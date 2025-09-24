@@ -1,0 +1,21 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.simbirsoft'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter',
+            "org.seleniumhq.selenium:selenium-java:4.35.0",
+            "org.assertj:assertj-core:3.27.5"
+    testCompileOnly('org.projectlombok:lombok:1.18.30')
+}
+
+test {
+    useJUnitPlatform()
+}
